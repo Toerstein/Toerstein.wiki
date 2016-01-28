@@ -1,5 +1,3 @@
-# Development status
-
 ## Implemented
 * Single file/diff-view GUI with line numbers and tabs
 * Command line parameters
@@ -19,6 +17,7 @@
 * Code analysis based comparing
 
 ## Planned GUI features
+* Drag&drop to open a file
 * Window list ( list of open files )
 * Goto line
 * Options menu

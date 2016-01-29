@@ -11,15 +11,18 @@
 * Simple line based comparing
 
 ## Planned features
-* Clean trailing spaces ( automatic/silent )
+* Clean trailing spaces ( automatic/manual, user selectable )
 * Character based comparing
 * Code analysis ( detect functions, variables ... )
 * Code analysis based comparing
+* Support for version control software ( 1. Simple access ( load previous version to diff-view ) 2. Submit changes to version control )
 
 ## Planned GUI features
 * Drag&drop to open a file
+* Go to line
+* Search from a file ( 1. Simple search 2. Code analysis based )
 * Window list ( list of open files )
-* Goto line
 * Options menu
 * Document map ( 1. basic document map 2. support diff-view )
 * Column mode editing
+* Unified look&feel in different platforms
